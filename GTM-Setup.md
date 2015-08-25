@@ -40,16 +40,16 @@ Setup listeners in Google Tag Manager
         - Label: {{event label}}
         - Value: {{event value}}
         - Fields to Set
-            - appName = {{app name}}
-            - appVersion = {{app version}}
-            - screenName = {{angulartics page path}}
+            - appName = {{App Name}}
+            - appVersion = {{App Version Code}}
+            - screenName = {{page path}}
         - Firing On: events
     - Tag Name: Pageviews
         - Tag Type: Universal Analytics
         - Tracking ID: YourGoogleAnalyticsID
         - Track Type: App View
         - Fields to Set
-            - appName = {{app name}}
-            - appVersion = {{app version}}
-            - screenName = {{angulartics page path}}
+            - appName = {{App Name}}
+            - appVersion = {{App Version Code}}
+            - screenName = {{page path}}
         - Firing On: pageviews
